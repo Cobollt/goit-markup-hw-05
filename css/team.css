@@ -1,0 +1,84 @@
+.team {
+  background-color: var(--light);
+}
+
+.team .listCard {
+  display: flex;
+  gap: 24px;
+}
+
+.team .container > .title {
+  font-weight: 700;
+  font-size: 36px;
+  line-height: 1.11;
+  letter-spacing: 0.02em;
+  text-align: center;
+  color: var(--dark);
+  margin-bottom: 72px;
+}
+
+.team .card {
+  background-color: var(--white-background);
+  width: calc((100% - 72px) / 4);
+  border-radius: 0 0 4px 4px;
+  box-shadow:
+    0 2px 1px 0 #2e2f4214,
+    0 1px 1px 0 #2e2f4229,
+    0 1px 6px 0 #2E2F4214;
+}
+
+.team .imageCard {
+  display: block;
+  width: 100%;
+  height: auto;
+}
+
+.team .textContainer {
+  text-align: center;
+  padding: 32px 16px;
+}
+
+.team .textContainer > .title {
+  font-weight: 500;
+  font-size: 20px;
+  line-height: 1.2;
+  letter-spacing: 0.02em;
+  color: var(--dark);
+  margin-bottom: 8px;
+}
+
+.team .textContainer > .text {
+  font-weight: 400;
+  font-size: 16px;
+  line-height: 1.5;
+  letter-spacing: 0.02em;
+  margin-bottom: 8px;
+}
+
+.team .socials {
+  display: flex;
+  gap: 24px;
+  justify-content: center;
+}
+
+.team .link {
+  display: block;
+  background-color: var(--primary-brand);
+  border-radius: 40px;
+  width: 40px;
+  height: 40px;
+  position: relative;
+  transition: background-color 250ms cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+.team .link:hover,
+.team .link:focus {
+  background-color: var(--pressed-state);
+}
+
+.team .icon {
+  fill: var(--light);
+  position: absolute;
+  top: 12px;
+  left: 12px;
+}

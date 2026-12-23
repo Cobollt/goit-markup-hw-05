@@ -1,0 +1,77 @@
+.footer {
+  background-color: var(--dark);
+  padding: 100px 0;
+}
+
+.footer .logo {
+  text-decoration: none;
+  color: var(--light);
+  font-family: "raleway", sans-serif;
+  font-weight: 700;
+  font-size: 18px;
+  line-height: 1.33;
+  letter-spacing: 0.03em;
+  text-transform: uppercase;
+  display: inline-block;
+  margin-bottom: 16px;
+}
+
+.footer .logo .web {
+  color: var(--primary-brand);
+}
+
+.footer .text {
+  color: var(--light);
+  font-weight: 400;
+  font-size: 16px;
+  line-height: 1.5;
+  letter-spacing: 0.02em;
+  max-width: 264px;
+}
+
+.footer .container {
+  display: flex;
+}
+
+.footer .left {
+  margin-right: 120px;
+}
+
+.footer .socials {
+  display: flex;
+  color: var(--white-background);
+  font-weight: 500;
+  font-size: 16px;
+  line-height: 1.5;
+  letter-spacing: 0.02em;
+  flex-direction: column;
+  gap: 16px;
+}
+
+.footer .socialsLink {
+  display: flex;
+  gap: 16px;
+}
+
+.footer .link {
+  display: block;
+  background-color: var(--primary-brand);
+  border-radius: 40px;
+  width: 40px;
+  height: 40px;
+  position: relative;
+  transition: background-color 250ms cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+.footer .link:hover,
+.footer .link:focus {
+  background-color: var(--success);
+}
+
+.footer .icon {
+  fill: var(--light);
+  position: absolute;
+  top: 8px;
+  left: 8px;
+  transition: fill 250ms cubic-bezier(0.4, 0, 0.2, 1);
+}

@@ -1,0 +1,43 @@
+.features {
+  background-color: var(--white-background);
+}
+
+.features .container .ul {
+  display: flex;
+  gap: 24px;
+}
+
+.features .block {
+  background-color: var(--light);
+  border: 1px solid var(--subtle-text);
+  border-radius: 4px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 112px;
+  margin-bottom: 8px;
+}
+
+.features .icon {
+  fill: var(--dark);
+}
+
+.features .list {
+  width: calc((100% - 72px) / 4);
+}
+
+.features .list > .title {
+  color: var(--dark);
+  font-weight: 500;
+  font-size: 20px;
+  line-height: 1.2;
+  letter-spacing: 0.02em;
+  margin-bottom: 8px;
+}
+
+.features .text {
+  font-weight: 400;
+  font-size: 16px;
+  line-height: 1.5;
+  letter-spacing: 0.02em;
+}
